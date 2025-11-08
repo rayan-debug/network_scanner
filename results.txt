@@ -1,0 +1,76 @@
+Starting automatic scanning and analysis...
+
+Detected active interface: \Device\NPF_{FB448EA1-70DD-4490-8BD8-2162A5F9D14E}
+Detected local IP range: 192.168.1.0/24
+Scanning network...
+Network scan results:
+Starting Nmap 7.95 ( https://nmap.org ) at 2024-11-24 23:02 Middle East Standard Time
+Nmap scan report for 192.168.1.1
+Host is up (0.029s latency).
+Not shown: 95 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+23/tcp   open  telnet
+53/tcp   open  domain
+80/tcp   open  http
+1900/tcp open  upnp
+MAC Address: E4:C3:2A:F8:61:62 (TP-Link Technologies)
+
+Nmap scan report for 192.168.1.100
+Host is up (0.026s latency).
+All 100 scanned ports on 192.168.1.100 are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 04:79:70:D8:06:5A (Huawei Technologies)
+
+Nmap scan report for 192.168.1.102
+Host is up (0.064s latency).
+Not shown: 99 closed tcp ports (reset)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+MAC Address: 6A:86:2E:F3:F7:2D (Unknown)
+
+Nmap scan report for 192.168.1.103
+Host is up (0.011s latency).
+All 100 scanned ports on 192.168.1.103 are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 3E:30:4D:43:33:23 (Unknown)
+
+Nmap scan report for 192.168.1.106
+Host is up (0.021s latency).
+All 100 scanned ports on 192.168.1.106 are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: D2:A9:B4:06:14:47 (Unknown)
+
+Nmap scan report for 192.168.1.107
+Host is up (0.013s latency).
+Not shown: 99 closed tcp ports (reset)
+PORT     STATE SERVICE
+8080/tcp open  http-proxy
+MAC Address: 78:BD:BC:F6:46:4A (Samsung Electronics)
+
+Nmap scan report for 192.168.1.109
+Host is up (0.015s latency).
+All 100 scanned ports on 192.168.1.109 are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: A2:77:B0:A6:63:51 (Unknown)
+
+Nmap scan report for 192.168.1.118
+Host is up (0.014s latency).
+All 100 scanned ports on 192.168.1.118 are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 34:B2:0A:47:34:22 (Huawei Device)
+
+Nmap scan report for 192.168.1.105
+Host is up (0.00032s latency).
+Not shown: 97 closed tcp ports (reset)
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Nmap done: 256 IP addresses (9 hosts up) scanned in 12.89 seconds
+
+Capturing packets...
+No packets captured. Ensure traffic is present on the network.
+Results saved to results.txt
+
